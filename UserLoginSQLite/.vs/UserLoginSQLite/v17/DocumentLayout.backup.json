@@ -1,0 +1,228 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\views\\userlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\views\\userlist.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\controllers\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\controllers\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\controllers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\controllers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\views\\adduser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\views\\adduser.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\views\\userlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\views\\userlist.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\views\\adduser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\views\\adduser.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|c:\\users\\matej\\source\\repos\\userloginsqlite\\userloginsqlite\\userloginsqlite.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EC6BAADA-D055-40E8-B634-1A9F22E84328}|UserLoginSQLite\\UserLoginSQLite.csproj|solutionrelative:userloginsqlite\\userloginsqlite.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataHandler.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Controllers\\DataHandler.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Controllers\\DataHandler.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Controllers\\DataHandler.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Controllers\\DataHandler.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAAUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:24:33.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddUser.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\AddUser.xaml.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Views\\AddUser.xaml.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\AddUser.xaml.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Views\\AddUser.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:32:28.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:33:46.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserList.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\UserList.xaml.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Views\\UserList.xaml.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\UserList.xaml.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Views\\UserList.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAwwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:34:42.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserList.xaml",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\UserList.xaml",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Views\\UserList.xaml",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\UserList.xaml",
+              "RelativeToolTip": "UserLoginSQLite\\Views\\UserList.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T10:27:21.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Models\\User.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:26:04.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Models\\Admin.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:25:25.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Controllers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Controllers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Controllers\\PasswordHelper.cs",
+              "RelativeToolTip": "UserLoginSQLite\\Controllers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T10:24:58.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\App.xaml",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\App.xaml",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\App.xaml",
+              "RelativeToolTip": "UserLoginSQLite\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T10:35:10.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "UserLoginSQLite\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T10:27:03.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AddUser.xaml",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\AddUser.xaml",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\Views\\AddUser.xaml",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\Views\\AddUser.xaml",
+              "RelativeToolTip": "UserLoginSQLite\\Views\\AddUser.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-26T10:26:39.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserLoginSQLite",
+              "DocumentMoniker": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\UserLoginSQLite.csproj",
+              "RelativeDocumentMoniker": "UserLoginSQLite\\UserLoginSQLite.csproj",
+              "ToolTip": "C:\\Users\\matej\\source\\repos\\UserLoginSQLite\\UserLoginSQLite\\UserLoginSQLite.csproj",
+              "RelativeToolTip": "UserLoginSQLite\\UserLoginSQLite.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T10:23:26.685Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
